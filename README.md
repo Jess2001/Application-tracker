@@ -1,6 +1,6 @@
 # Workflow Tracker
 
-A mini application workflow tracker built with **Django + Django Ninja** (backend) and **React + Vite** (frontend).
+A mini application workflow tracker built with **Django + Django Ninja** (backend) and **React + Vite** (frontend).I have also attacched sccreenshots of the UI 
 
 ---
 
@@ -145,3 +145,11 @@ All rules are enforced at the model layer (`Application.submit()`, `.start_revie
 7. **Optimistic UI updates** — update state immediately on action, roll back on error.
 8. **Docker Compose** — containerise both services for one-command startup.
 9. **Production settings** — environment-variable-driven config, whitenoise for static files, gunicorn.
+
+
+SEE SCREENSHOTS BELOW
+
+<img width="1680" height="1050" alt="Screenshot 2026-05-22 at 13 41 41" src="https://github.com/user-attachments/assets/f41356a7-94ca-45f6-93a5-0377d5924c25" />
+<img width="1680" height="1050" alt="Screenshot 2026-05-22 at 13 41 13" src="https://github.com/user-attachments/assets/daa928a8-98f0-4de5-9fbf-27f8de65f9c2" />
+<img width="1680" height="1050" alt="Screenshot 2026-05-22 at 13 41 06" src="https://github.com/user-attachments/assets/328c2bc5-3557-4689-96f4-d23da1ce572a" />
+

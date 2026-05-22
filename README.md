@@ -1,3 +1,7 @@
+NAME: JECINTA WANGUI
+EMAIL:jecintawangui2001@gmail.com
+
+
 # Workflow Tracker
 
 A mini application workflow tracker built with **Django + Django Ninja** (backend) and **React + Vite** (frontend).I have also attacched sccreenshots of the UI 
